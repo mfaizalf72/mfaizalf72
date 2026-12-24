@@ -1,6 +1,6 @@
 <h1 align="center">Hi, I'm Mahammad Faizal 👋</h1>
 
-<h3 align="center">Python Backend Engineer | FastAPI • Async Systems • LLMs / RAG • n8n Automation • Docker</h3>
+<h3 align="center">Python Backend Engineer | FastAPI • PostgreSQL • LLMs / RAG • n8n Automation • Docker</h3>
 
 <p align="center">
   <a href="https://linkedin.com/in/mfaizalf72">
@@ -21,14 +21,15 @@
 
 ## 👨‍💻 About Me
 
-I am a **Backend Engineer** based in Mangalore, India, specializing in **Python, asynchronous backend architectures, and intelligent automation systems**. I build high-concurrency RESTful APIs, transactional relational database backends, automated webhook pipelines, and secure Retrieval-Augmented Generation (RAG) applications.
+I am a **Backend Engineer** based in Mangalore, India, specializing in **Python, FastAPI, relational database backends, and practical AI-integrated workflows**. I build RESTful APIs, relational data models, automated webhook pipelines, and Retrieval-Augmented Generation (RAG) applications.
 
-With a polyglot engineering foundation in both **Python and Java/Spring Boot**, I focus on clean layered architecture, database-level concurrency control (`SELECT FOR UPDATE`), containerized deployments with **Docker**, and event-driven automation via **n8n**.
+Currently working at **TinkerSpace** in Mangalore, with a foundation across **Python and Java/Spring Boot**, focusing on clean backend architecture, authentication/authorization, containerized deployments with **Docker**, and workflow automation via **n8n**.
 
-- 🔭 Currently building **[Evently](https://github.com/mfaizalf72/Evently)** — A high-concurrency event & ticket booking platform with database-level locking, n8n automations, and an AI policy support assistant.
-- 🤖 Engineering **AI & RAG systems** with custom document ingestion, vector embeddings, chunk-level RBAC filtering, and LLM integrations.
-- ⚙️ Automating business workflows and webhook pipelines using **n8n** and transactional outbox patterns.
-- 🐳 Containerizing microservices and environments with **Docker & Docker Compose**.
+- 💼 Currently working at **TinkerSpace (Mangalore)** as a **Python Backend Developer & Technical Facilitator (IoT/Robotics)** — building Python control scripts, performing QA testing on TinkerPi, and mentoring students in robotics & prototyping.
+- 🔭 Recently built **[Rentall](https://github.com/mfaizalf72/Rentall)** — A full-stack equipment & item rental platform with FastAPI, PostgreSQL, SQLAlchemy, Alembic, JWT auth, Docker, and a Gemini-powered AI assistant.
+- 🎟️ Building **[Evently](https://github.com/mfaizalf72/Evently)** — A high-concurrency event & ticket booking platform with database-level locking, n8n automations, and an AI policy support assistant.
+- 🤖 Engineering **AI & RAG systems** with Gemini API integration, policy retrieval, tool calling, and structured Pydantic outputs.
+- 🐳 Containerizing applications and environments with **Docker & Docker Compose**.
 - 📍 Based in **Mangalore, India**.
 
 ---
@@ -46,6 +47,7 @@ With a polyglot engineering foundation in both **Python and Java/Spring Boot**, 
 ![JWT](https://img.shields.io/badge/JWT_Auth-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
 
 ### AI, LLM & Workflow Automation
+![Google Gemini](https://img.shields.io/badge/Google_Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
 ![LLMs](https://img.shields.io/badge/LLM_Integration-FF6F00?style=for-the-badge&logo=openai&logoColor=white)
 ![RAG](https://img.shields.io/badge/RAG_Architecture-4B0082?style=for-the-badge)
 ![n8n](https://img.shields.io/badge/n8n_Automations-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
@@ -64,11 +66,13 @@ With a polyglot engineering foundation in both **Python and Java/Spring Boot**, 
 ![GitHub Actions](https://img.shields.io/badge/CI/CD-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 ![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white)
+![Render](https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black)
 ![Railway](https://img.shields.io/badge/Railway-0B0D0E?style=for-the-badge&logo=railway&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
 
 ### Frontend (Complementary)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwindcss&logoColor=white)
 
@@ -76,7 +80,19 @@ With a polyglot engineering foundation in both **Python and Java/Spring Boot**, 
 
 ## 🚀 Featured Projects
 
-### 1. [Evently 🎟️](https://github.com/mfaizalf72/Evently)
+### 1. [Rentall 🧰](https://github.com/mfaizalf72/Rentall)
+**Full-Stack Equipment & Item Rental Platform with Gemini AI Assistant**
+- Built a containerized **FastAPI** backend and **React (Vite)** frontend supporting user accounts, item listings, rental bookings, and payment tracking.
+- Designed a normalized **PostgreSQL** relational schema (`users`, `items`, `rentals`, `payments`) using **SQLAlchemy ORM** and version-controlled **Alembic** migrations.
+- Implemented **JWT authentication** with **bcrypt** password hashing and server-side role-based access control (RBAC).
+- Integrated a **Gemini API** assistant with RAG policy retrieval, structured Pydantic outputs, and tool calling to query live database inventory.
+- Packaged the backend with **Docker** for cloud deployment and verified core endpoints with **Pytest**.
+
+> **Tech Stack:** Python, FastAPI, PostgreSQL, SQLAlchemy, Alembic, JWT, Bcrypt, Gemini API, React (Vite), Pytest, Docker, Render
+
+---
+
+### 2. [Evently 🎟️](https://github.com/mfaizalf72/Evently)
 **Production-Grade Event Management & Ticket Platform with Database-Level Concurrency Control**
 - Engineered an asynchronous backend in **FastAPI** with **SQLAlchemy 2.0 (asyncpg)** and **PostgreSQL**.
 - Solved race conditions and ticket overbooking under heavy load using atomic conditional updates, database constraints, and `SELECT FOR UPDATE` pessimistic locking.
@@ -88,7 +104,7 @@ With a polyglot engineering foundation in both **Python and Java/Spring Boot**, 
 
 ---
 
-### 2. [Enterprise RAG & AI Query Intelligence (LLM-Logging)](https://github.com/mfaizalf72/LLM-Logging)
+### 3. [Enterprise RAG & AI Query Intelligence (LLM-Logging)](https://github.com/mfaizalf72/LLM-Logging)
 **Secure AI Query Logging, Audit Trail & Document Retrieval System**
 - Architected an Enterprise RAG system featuring semantic document search, embedding ingestion, and vector retrieval.
 - Implemented **Role-Based Access Control (RBAC)** at the chunk level, ensuring unauthorized document chunks are never leaked to the context layer.
@@ -98,7 +114,7 @@ With a polyglot engineering foundation in both **Python and Java/Spring Boot**, 
 
 ---
 
-### 3. [Team Task Manager](https://github.com/mfaizalf72/team-task-manager-backend)
+### 4. [Team Task Manager](https://github.com/mfaizalf72/team-task-manager-backend)
 **Full-Stack Distributed Task Management System with RBAC**
 - Engineered backend services using **Java & Spring Boot** with stateless **JWT authentication**.
 - Designed role-based permissions (Admin vs. Member), priority scheduling queues, timeline tracking, and RESTful CRUD endpoints.
@@ -109,7 +125,7 @@ With a polyglot engineering foundation in both **Python and Java/Spring Boot**, 
 
 ---
 
-### 4. [DevOps & Containerized Infrastructure](https://github.com/mfaizalf72/devops-internship-assignment)
+### 5. [DevOps & Containerized Infrastructure](https://github.com/mfaizalf72/devops-internship-assignment)
 **Automated CI/CD Pipelines, Multi-Stage Docker Builds & Configuration Management**
 - Implemented multi-stage Docker builds to optimize image footprints for backend runtime environments.
 - Configured automated continuous integration and testing workflows with GitHub Actions.
@@ -120,14 +136,20 @@ With a polyglot engineering foundation in both **Python and Java/Spring Boot**, 
 
 ## 💼 Experience
 
+### Python Backend Developer & Technical Facilitator (IoT/Robotics)  
+**TinkerSpace | Mangalore, India | June 2026 – Present**
+- Developed Python control scripts for autonomous robotics prototypes (line-following and obstacle-avoidance systems) alongside Arduino Nano and ESP microcontroller setups.
+- Performed manual QA and exploratory testing on the TinkerPi application, identifying, reproducing, and reporting functional, UI, and layout bugs.
+- Facilitated Atal Tinkering Lab (ATL) sessions at JNV Kasaragod, mentoring students on robotics fundamentals, hardware prototyping, and structured problem-solving.
+
 ### Full Stack Developer Intern  
-**ExcelR Solutions | Bengaluru, India**
+**ExcelR Solutions | Bengaluru, India | Aug 2025 – Feb 2026**
 - Built scalable REST APIs, relational schemas, and integrated frontend applications.
 - Implemented authentication, authorization filters, query optimization, and structured unit/integration testing.
 - Managed collaborative version control workflows using Git and GitHub.
 
 ### Project Planning Engineer  
-**PlantTech - Saudi Aramco Project | Riyadh, Saudi Arabia**
+**PlantTech - Saudi Aramco Project | Riyadh, Saudi Arabia | Jan 2025 – Jul 2025**
 - Handled engineering tracking systems, operational KPI dashboards, and structured milestone reporting.
 - Coordinated cross-functional workflows under strict quality and timeline SLAs.
 
@@ -144,10 +166,10 @@ With a polyglot engineering foundation in both **Python and Java/Spring Boot**, 
 
 ## 📌 Currently Deep-Diving Into
 
-- 🧠 **Agentic AI & Advanced RAG**: GraphRAG, hybrid vector/keyword retrieval, and guardrailed multi-agent tool execution.
-- ⚡ **Workflow Orchestration**: Advanced n8n pipelines, webhook listeners, and event-driven automation.
-- 🐳 **Microservices & DevOps**: Docker orchestration, Redis caching, and message queues.
-- 📐 **High-Scale System Design**: Database sharding, read-replicas, and distributed concurrency patterns.
+- 🧠 **Agentic AI & RAG**: Tool calling, hybrid retrieval, and reliable LLM error handling.
+- ⚡ **Workflow Orchestration**: n8n pipelines, webhook listeners, and event-driven automation.
+- 🐳 **Backend Engineering & DevOps**: Modular FastAPI architecture, PostgreSQL query optimization, and Docker deployments.
+- 💻 **Core CS Fundamentals**: Data Structures & Algorithms in Python and raw PostgreSQL mastery.
 
 ---
 
